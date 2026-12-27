@@ -4,7 +4,7 @@ import { ChevronRight } from 'lucide-react';
 export default function ServicesSection() {
   return (
     <section id="services" className="py-20 bg-[#f8fafc]">
-      <div className="max-w-7xl mx-auto px-4 md:px-12">
+      <div className="w-full px-4 md:px-8 lg:px-12 xl:px-16">
         <div className="text-center max-w-3xl mx-auto mb-16 flex flex-col items-center">
           <div className="text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2 mb-2">
             <span className="text-[#e50914]">02</span>

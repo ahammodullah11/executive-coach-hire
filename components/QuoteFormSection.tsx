@@ -31,7 +31,7 @@ export default function QuoteFormSection() {
 
   return (
     <section id="quote" className="py-24 bg-[#f8fafc] border-t border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 md:px-12">
+      <div className="w-full px-4 md:px-8 lg:px-12 xl:px-16">
         <div className="bg-white rounded-3xl shadow-xl border border-slate-200/80 p-8 md:p-16">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* Left Column: Heading & Info */}

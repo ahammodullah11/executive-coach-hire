@@ -37,7 +37,7 @@ export default function Footer() {
 
       {/* Footer */}
       <footer id="contact" className="bg-[#0b132b] text-slate-400 text-sm border-t border-white/10 pt-16 pb-12">
-        <div className="max-w-7xl mx-auto px-4 md:px-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
+        <div className="w-full px-4 md:px-8 lg:px-12 xl:px-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
           {/* Brand Column */}
           <div className="lg:col-span-1 flex flex-col gap-4">
             <div className="flex items-center gap-2">
@@ -104,7 +104,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="max-w-7xl mx-auto px-4 md:px-12 border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs gap-4 text-slate-400">
+        <div className="w-full px-4 md:px-8 lg:px-12 xl:px-16 border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs gap-4 text-slate-400">
           <p>© 2026 Travellers Globe. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <a href="#" className="hover:text-white transition">Privacy Policy</a>

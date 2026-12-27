@@ -4,7 +4,7 @@ import { ChevronRight, ArrowUpRight } from 'lucide-react';
 export default function PartnershipsSection() {
   return (
     <section className="bg-[#0b132b] text-white relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 md:px-12 flex flex-col lg:flex-row items-center gap-16 py-24">
+      <div className="w-full px-4 md:px-8 lg:px-12 xl:px-16 flex flex-col lg:flex-row items-center gap-16 py-24">
         <div className="w-full lg:w-1/2">
           <div className="rounded-2xl overflow-hidden shadow-2xl border border-white/10 relative">
             <img

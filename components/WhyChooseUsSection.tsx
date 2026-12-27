@@ -5,7 +5,7 @@ export default function WhyChooseUsSection() {
   return (
     <section className="py-24 bg-[#0b132b] text-white relative overflow-hidden">
       <div className="absolute inset-0 opacity-20 bg-cover bg-center" style={{ backgroundImage: "url('/Port Marion (5).jpeg')" }}></div>
-      <div className="max-w-7xl mx-auto px-4 md:px-12 relative z-10">
+      <div className="w-full px-4 md:px-8 lg:px-12 xl:px-16 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2 mb-3">
             <span className="text-[#e50914]">04</span>

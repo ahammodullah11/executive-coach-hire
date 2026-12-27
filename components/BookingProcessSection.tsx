@@ -4,7 +4,7 @@ import { MessageSquareText, FileText, CheckCircle2, Smile } from 'lucide-react';
 export default function BookingProcessSection() {
   return (
     <section className="py-24 bg-white border-y border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 md:px-12">
+      <div className="w-full px-4 md:px-8 lg:px-12 xl:px-16">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-16 gap-6">
           <div className="flex flex-col gap-2">
             <div className="text-xs uppercase tracking-widest font-semibold flex items-center gap-2">

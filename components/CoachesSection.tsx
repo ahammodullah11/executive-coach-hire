@@ -4,7 +4,7 @@ import { Users, Zap, Wifi, ShieldCheck } from 'lucide-react';
 export default function CoachesSection() {
   return (
     <section id="coaches" className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 md:px-12">
+      <div className="w-full px-4 md:px-8 lg:px-12 xl:px-16">
         {/* Top Header Row like reference image 2 */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
           <div className="flex flex-col gap-2">
