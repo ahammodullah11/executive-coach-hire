@@ -18,14 +18,14 @@ export default function AboutSection() {
           </div>
 
           {/* Right Column: Heading & 2-column text grid */}
-          <div className="lg:col-span-9 flex flex-col gap-8">
+          <div className="lg:col-span-9 flex flex-col gap-8 w-full max-w-none">
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-normal text-[#0b132b] leading-[1.15]">
               Your Travel Partner for Every Journey
             </h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 text-sm leading-relaxed">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 text-sm leading-relaxed w-full">
               {/* Left text column */}
-              <div className="flex flex-col gap-6">
+              <div className="flex flex-col gap-6 w-full">
                 <p className="text-[#0b132b] font-medium text-base">
                   At Travellers Globe, we provide executive coach hire solutions for businesses, tour operators and private groups travelling across the UK, Ireland and Europe.
                 </p>
@@ -40,7 +40,7 @@ export default function AboutSection() {
               </div>
 
               {/* Right text column */}
-              <div className="flex flex-col gap-6 text-slate-500 font-light">
+              <div className="flex flex-col gap-6 text-slate-500 font-light w-full">
                 <p>
                   Whether you are organising a multi-day tour, planning a corporate event or arranging transport for a private occasion, our approach is centred on your group's travel requirements.
                 </p>
