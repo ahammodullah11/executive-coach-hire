@@ -8,7 +8,7 @@ export default function NavigationBar() {
 
   return (
     <header className="absolute top-0 left-0 right-0 z-50 bg-transparent text-white">
-      <div className="max-w-7xl mx-auto px-4 md:px-12 h-24 flex items-center justify-between">
+      <div className="w-full px-4 md:px-8 lg:px-12 xl:px-16 h-24 flex items-center justify-between">
         <a href="#" className="flex items-center gap-3">
           <div className="flex items-center">
             <span className="text-[#e50914] font-bold text-3xl font-serif tracking-tighter">🛞</span>
