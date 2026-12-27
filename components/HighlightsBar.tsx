@@ -4,7 +4,7 @@ import { Armchair, Globe, SlidersHorizontal, Briefcase } from 'lucide-react';
 export default function HighlightsBar() {
   return (
     <section className="bg-white border-b border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 md:px-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-200">
+      <div className="w-full px-4 md:px-8 lg:px-12 xl:px-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-200">
         <div className="py-10 px-6 lg:px-8 flex flex-col justify-between gap-12 group hover:bg-slate-50 transition">
           <div className="flex justify-between items-start">
             <Armchair className="w-7 h-7 text-[#0b132b]" />
