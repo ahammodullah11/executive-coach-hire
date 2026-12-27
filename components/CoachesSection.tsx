@@ -29,7 +29,7 @@ export default function CoachesSection() {
           <div className="lg:col-span-7 flex flex-col gap-4">
             <div className="rounded-xl overflow-hidden shadow-lg h-80 sm:h-96 w-full">
               <img
-                src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=1200"
+                src="/Urquhart Castle.jpeg"
                 alt="Coach Interior"
                 className="w-full h-full object-cover"
               />
@@ -37,14 +37,14 @@ export default function CoachesSection() {
             <div className="grid grid-cols-2 gap-4">
               <div className="rounded-xl overflow-hidden shadow-md h-40 sm:h-48">
                 <img
-                  src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&q=80&w=600"
+                  src="/Port Marion.jpeg"
                   alt="Coach Exterior"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="rounded-xl overflow-hidden shadow-md h-40 sm:h-48">
                 <img
-                  src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&q=80&w=600"
+                  src="/Port Marion (1).jpeg"
                   alt="Coach Fleet"
                   className="w-full h-full object-cover"
                 />

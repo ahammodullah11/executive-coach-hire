@@ -3,7 +3,7 @@ import React from 'react';
 export default function CtaBanner() {
   return (
     <section className="relative py-24 bg-[#0b132b] text-white overflow-hidden text-center">
-      <div className="absolute inset-0 opacity-35 bg-cover bg-center" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=2000')" }}></div>
+      <div className="absolute inset-0 opacity-35 bg-cover bg-center" style={{ backgroundImage: "url('/Port Marion (6).jpeg')" }}></div>
       <div className="absolute inset-0 bg-[#0b132b]/85"></div>
       <div className="max-w-4xl mx-auto px-4 relative z-10 flex flex-col items-center gap-6">
         <h2 className="text-3xl md:text-5xl font-serif font-bold">

@@ -35,7 +35,7 @@ export default function AboutSection() {
           <div className="w-full lg:w-1/2">
             <div className="rounded-xl overflow-hidden shadow-2xl border border-slate-200">
               <img
-                src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&q=80&w=1200"
+                src="/Italy ski trip.jpeg"
                 alt="Travellers Globe Executive Coach"
                 className="w-full h-auto object-cover transform hover:scale-105 transition duration-500"
               />

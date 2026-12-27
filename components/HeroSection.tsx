@@ -4,7 +4,7 @@ import { ChevronRight, ArrowUpRight } from 'lucide-react';
 export default function HeroSection() {
   return (
     <section className="relative bg-[#0b132b] text-white overflow-hidden min-h-[95vh] flex flex-col justify-between pt-28 pb-0">
-      <div className="absolute inset-0 opacity-45 bg-cover bg-center" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=2000')" }}></div>
+      <div className="absolute inset-0 opacity-45 bg-cover bg-center" style={{ backgroundImage: "url('/effile-tower.jpeg')" }}></div>
       <div className="absolute inset-0 bg-gradient-to-r from-[#0b132b]/90 via-[#0b132b]/60 to-transparent"></div>
       
       <div className="max-w-7xl mx-auto px-4 md:px-12 relative z-10 w-full flex-1 flex items-center">
@@ -38,22 +38,22 @@ export default function HeroSection() {
           <div className="lg:col-span-4 flex flex-col justify-end lg:items-end">
             <div className="flex flex-col gap-6 text-left lg:border-l border-white/20 lg:pl-8">
               <a href="#destinations" className="group flex items-center justify-start gap-3 text-white hover:text-[#e50914] transition">
-                <span className="w-8 h-8 rounded-full border border-white/30 flex items-center justify-center group-hover:border-[#e50914] group-hover:bg-[#e50914] transition">
-                  <ArrowUpRight className="w-4 h-4 text-[#e50914] group-hover:text-white transition" />
-                </span>
                 <span className="font-serif text-lg tracking-wide">United Kingdom</span>
-              </a>
-              <a href="#destinations" className="group flex items-center justify-start gap-3 text-white hover:text-[#e50914] transition">
                 <span className="w-8 h-8 rounded-full border border-white/30 flex items-center justify-center group-hover:border-[#e50914] group-hover:bg-[#e50914] transition">
                   <ArrowUpRight className="w-4 h-4 text-[#e50914] group-hover:text-white transition" />
                 </span>
+              </a>
+              <a href="#destinations" className="group flex items-center justify-start gap-3 text-white hover:text-[#e50914] transition">
                 <span className="font-serif text-lg tracking-wide">Ireland</span>
-              </a>
-              <a href="#destinations" className="group flex items-center justify-start gap-3 text-white hover:text-[#e50914] transition">
                 <span className="w-8 h-8 rounded-full border border-white/30 flex items-center justify-center group-hover:border-[#e50914] group-hover:bg-[#e50914] transition">
                   <ArrowUpRight className="w-4 h-4 text-[#e50914] group-hover:text-white transition" />
                 </span>
+              </a>
+              <a href="#destinations" className="group flex items-center justify-start gap-3 text-white hover:text-[#e50914] transition">
                 <span className="font-serif text-lg tracking-wide">Europe</span>
+                <span className="w-8 h-8 rounded-full border border-white/30 flex items-center justify-center group-hover:border-[#e50914] group-hover:bg-[#e50914] transition">
+                  <ArrowUpRight className="w-4 h-4 text-[#e50914] group-hover:text-white transition" />
+                </span>
               </a>
             </div>
           </div>

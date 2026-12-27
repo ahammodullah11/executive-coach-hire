@@ -33,13 +33,13 @@ export default function ServicesSection() {
               </p>
               <div>
                 <a href="#quote" className="inline-flex items-center gap-2 text-[#0b132b] font-semibold hover:text-[#e50914] transition text-sm">
-                  Explore Tour Operator Services <ChevronRight className="w-4 h-4 text-[#e50914]" />
+                  Explore Tour Operator Services <span className="text-[#e50914]">↗</span>
                 </a>
               </div>
             </div>
             <div className="w-full md:w-1/2 h-80 md:h-96 relative">
               <img
-                src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&q=80&w=1000"
+                src="/Port Marion (2).jpeg"
                 alt="Tour Operator Coach Hire"
                 className="w-full h-full object-cover"
               />
@@ -59,15 +59,15 @@ export default function ServicesSection() {
               </p>
               <div>
                 <a href="#quote" className="inline-flex items-center gap-2 text-[#0b132b] font-semibold hover:text-[#e50914] transition text-sm">
-                  Explore Corporate Services <ChevronRight className="w-4 h-4 text-[#e50914]" />
+                  Explore Corporate Services <span className="text-[#e50914]">↗</span>
                 </a>
               </div>
             </div>
-            <div className="w-full md:w-1/2 h-80 md:h-96 relative">
+            <div className="w-full md:w-1/2 h-80 md:h-96 relative overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&fit=crop&q=80&w=1000"
+                src="/effile-tower.jpeg"
                 alt="Corporate Coach Hire"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-bottom"
               />
             </div>
           </div>
@@ -85,13 +85,13 @@ export default function ServicesSection() {
               </p>
               <div>
                 <a href="#quote" className="inline-flex items-center gap-2 text-[#0b132b] font-semibold hover:text-[#e50914] transition text-sm">
-                  Explore Private Hire <ChevronRight className="w-4 h-4 text-[#e50914]" />
+                  Explore Private Hire <span className="text-[#e50914]">↗</span>
                 </a>
               </div>
             </div>
             <div className="w-full md:w-1/2 h-80 md:h-96 relative">
               <img
-                src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&q=80&w=1000"
+                src="/service-03.jpg"
                 alt="Private Coach Hire"
                 className="w-full h-full object-cover"
               />

@@ -3,12 +3,12 @@ import { ChevronRight, ArrowUpRight } from 'lucide-react';
 
 export default function PartnershipsSection() {
   return (
-    <section className="py-24 bg-[#0b132b] text-white relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 md:px-12 flex flex-col lg:flex-row items-center gap-16">
+    <section className="bg-[#0b132b] text-white relative overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 md:px-12 flex flex-col lg:flex-row items-center gap-16 py-24">
         <div className="w-full lg:w-1/2">
           <div className="rounded-2xl overflow-hidden shadow-2xl border border-white/10 relative">
             <img
-              src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&q=80&w=1000"
+              src="/London eye.jpeg"
               alt="Partnerships London Eye"
               className="w-full h-auto object-cover transform hover:scale-105 transition duration-700"
             />

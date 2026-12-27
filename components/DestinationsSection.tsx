@@ -17,26 +17,32 @@ export default function DestinationsSection() {
           <p className="text-slate-600">
             From local journeys to international group travels, Travellers Globe provides coach hire solutions across a wide range of destinations.
           </p>
+          <p className="text-slate-600 text-sm mt-2">
+            Wherever your next journey takes you, speak to our team about your travel requirements.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="bg-[#f8fafc] rounded-xl overflow-hidden border border-slate-200 shadow-md flex flex-col">
             <div className="h-64 relative">
               <img
-                src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&q=80&w=800"
+                src="/London eye.jpeg"
                 alt="United Kingdom"
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="p-6 flex flex-col flex-1 justify-between">
               <div>
-                <h3 className="text-2xl font-serif font-bold text-[#0b132b] mb-2">United Kingdom</h3>
+                <div className="flex items-center justify-between mb-2">
+                  <h3 className="text-2xl font-serif font-bold text-[#0b132b]">United Kingdom</h3>
+                  <span className="text-[#e50914] text-lg leading-none">↗</span>
+                </div>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
                   Explore coach hire for business travel, organised tours and private group days out across the UK.
                 </p>
               </div>
               <a href="#quote" className="inline-flex items-center gap-2 text-[#0b132b] font-bold text-sm hover:text-[#e50914] transition">
-                Explore UK Coach Hire <ChevronRight className="w-4 h-4 text-[#e50914]" />
+                Explore UK Coach Hire →
               </a>
             </div>
           </div>
@@ -44,20 +50,23 @@ export default function DestinationsSection() {
           <div className="bg-[#f8fafc] rounded-xl overflow-hidden border border-slate-200 shadow-md flex flex-col">
             <div className="h-64 relative">
               <img
-                src="https://images.unsplash.com/photo-1590089415647-7c0936e67e3d?auto=format&fit=crop&q=80&w=800"
+                src="/Urquhart Castle.jpeg"
                 alt="Ireland"
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="p-6 flex flex-col flex-1 justify-between">
               <div>
-                <h3 className="text-2xl font-serif font-bold text-[#0b132b] mb-2">Ireland</h3>
+                <div className="flex items-center justify-between mb-2">
+                  <h3 className="text-2xl font-serif font-bold text-[#0b132b]">Ireland</h3>
+                  <span className="text-[#e50914] text-lg leading-none">↗</span>
+                </div>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
                   Discover group transportation options for organised tours, business events and private travel across Ireland.
                 </p>
               </div>
               <a href="#quote" className="inline-flex items-center gap-2 text-[#0b132b] font-bold text-sm hover:text-[#e50914] transition">
-                Explore Ireland Coach Hire <ChevronRight className="w-4 h-4 text-[#e50914]" />
+                Explore Ireland Coach Hire →
               </a>
             </div>
           </div>
@@ -65,20 +74,23 @@ export default function DestinationsSection() {
           <div className="bg-[#f8fafc] rounded-xl overflow-hidden border border-slate-200 shadow-md flex flex-col">
             <div className="h-64 relative">
               <img
-                src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=800"
+                src="/Italy ski trip.jpeg"
                 alt="Europe"
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="p-6 flex flex-col flex-1 justify-between">
               <div>
-                <h3 className="text-2xl font-serif font-bold text-[#0b132b] mb-2">Europe</h3>
+                <div className="flex items-center justify-between mb-2">
+                  <h3 className="text-2xl font-serif font-bold text-[#0b132b]">Europe</h3>
+                  <span className="text-[#e50914] text-lg leading-none">↗</span>
+                </div>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
                   Plan international group journeys, multi-day tours and European coach travel across European destinations.
                 </p>
               </div>
               <a href="#quote" className="inline-flex items-center gap-2 text-[#0b132b] font-bold text-sm hover:text-[#e50914] transition">
-                Explore European Coach Hire <ChevronRight className="w-4 h-4 text-[#e50914]" />
+                Explore European Coach Hire →
               </a>
             </div>
           </div>

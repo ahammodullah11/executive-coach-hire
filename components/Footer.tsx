@@ -6,7 +6,7 @@ export default function Footer() {
     <>
       {/* Ready to Plan Your Next Journey CTA Banner */}
       <section className="relative py-28 bg-[#0b132b] text-white overflow-hidden text-center">
-        <div className="absolute inset-0 opacity-40 bg-cover bg-center" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=2000')" }}></div>
+        <div className="absolute inset-0 opacity-40 bg-cover bg-center" style={{ backgroundImage: "url('/Port Marion (5).jpeg')" }}></div>
         <div className="absolute inset-0 bg-gradient-to-t from-[#0b132b] via-[#0b132b]/80 to-[#0b132b]/60"></div>
         <div className="max-w-4xl mx-auto px-4 relative z-10 flex flex-col items-center gap-6">
           <h2 className="text-3xl sm:text-5xl font-serif font-normal leading-tight">
