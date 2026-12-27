@@ -13,7 +13,6 @@ import PartnershipsSection from '@/components/PartnershipsSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import QuoteFormSection from '@/components/QuoteFormSection';
 import FaqSection from '@/components/FaqSection';
-import CtaBanner from '@/components/CtaBanner';
 import Footer from '@/components/Footer';
 
 export default function Home() {
@@ -32,7 +31,6 @@ export default function Home() {
       <TestimonialsSection />
       <QuoteFormSection />
       <FaqSection />
-      <CtaBanner />
       <Footer />
     </div>
   );
